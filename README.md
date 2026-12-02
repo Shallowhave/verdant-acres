@@ -1,6 +1,8 @@
 # Verdant Acres 🌻
 
 [![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun rank](https://make.fun/badge/best-gardening-game-20261201-2200/Shallowhave/verdant-acres/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun reward](https://make.fun/badge/best-gardening-game-20261201-2200/Shallowhave/verdant-acres/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
 
 A complete 2D gardening game, built for the [make.fun best gardening game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200). Original art, sounds and names — everything drawn with canvas code and WebAudio bleeps, no external assets, no network requests.
 
