@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Acres — a gardening game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>🌻 Verdant Acres</h1>
+    <p class="tagline">Plant, water, harvest — grow a garden through the seasons.</p>
+  </div>
+  <div class="calendar" id="calendar">
+    <div class="cal-title">Season Calendar</div>
+    <div class="season-row" id="calendar-seasons"></div>
+    <div class="cal-day"><span id="hud-season-name">Spring</span> · <span id="hud-season-day">Day 1 of 10</span></div>
+    <div class="day-dots" id="calendar-days"></div>
+    <div class="cal-blurb" id="hud-season-blurb"></div>
+  </div>
+  <div class="wallet">
+    <div class="coins">🪙 <span id="hud-coins">40</span> coins</div>
+    <div class="day" id="hud-day">Day 1</div>
+    <button id="sound-button" type="button">🔊 Sound on</button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="panel left">
+    <h2>Tools <span class="keys">keys 1–4</span></h2>
+    <div id="tool-list"></div>
+    <h2>Seed Inventory <span class="keys">click to select · keys 5–0</span></h2>
+    <div id="seed-list"></div>
+  </aside>
+
+  <section class="garden-wrap">
+    <canvas id="garden-canvas" width="660" height="532"></canvas>
+    <div class="garden-bar">
+      <span id="message-line">Welcome to Verdant Acres!</span>
+      <button id="end-day-button" type="button">🌙 End Day <span class="keys">Space</span></button>
+    </div>
+    <ul class="log" id="log-list"></ul>
+  </section>
+
+  <aside class="panel right">
+    <h2>Seed Shop</h2>
+    <div id="shop-list"></div>
+    <h2>Harvest Basket</h2>
+    <div id="harvest-list"></div>
+    <div class="harvest-foot">
+      <span id="harvest-total">Basket empty</span>
+      <button id="sell-button" type="button">Sell All</button>
+    </div>
+    <h2>Goal</h2>
+    <div class="goal-bar"><div class="goal-fill" id="goal-fill"></div></div>
+    <p class="goal-text" id="goal-text"></p>
+    <h2>How to play</h2>
+    <ol class="help">
+      <li>Hoe a bed, then plant a seed in it.</li>
+      <li>Water beds — crops only grow overnight, and only when the soil is moist.</li>
+      <li>Harvest ripe crops, sell them, buy better seeds.</li>
+      <li>Seasons change growth: plant what the season rewards.</li>
+    </ol>
+  </aside>
+</main>
+
+<div class="modal hidden" id="summary-modal">
+  <div class="modal-card">
+    <div id="summary-body"></div>
+    <button id="summary-close" type="button">Start the new day →</button>
+  </div>
+</div>
+
+<script src="src/config.js"></script>
+<script src="src/state.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
